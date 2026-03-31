@@ -1,0 +1,14 @@
+Open Source Manifesto
+=====================
+
+Date: 31 March 2026
+Author: sukam
+
+I use Linux every day, not just as a tool, but as a symbol of mukti.
+To me, freedom means mukti — the ability to learn, modify, and share without restriction.
+
+I believe in contributing back to the community. One day, I will build blueprints
+and share it freely with the world, so others can benefit, improve it, and pass it on.
+
+This is my commitment to open source: collaboration over control,
+transparency over secrecy, and community over competition.
